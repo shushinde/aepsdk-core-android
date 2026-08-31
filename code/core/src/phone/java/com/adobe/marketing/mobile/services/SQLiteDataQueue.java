@@ -179,9 +179,8 @@ final class SQLiteDataQueue implements DataQueue {
         Log.trace(
                 ServiceConstants.LOG_TAG,
                 LOG_PREFIX,
-                String.format(
-                        "peek - Successfully returned DataEntity (%s)",
-                        dataEntities.get(0).toString()));
+                "peek - Successfully returned DataEntity (%s)",
+                dataEntities.get(0));
         return dataEntities.get(0);
     }
 
